@@ -10,7 +10,7 @@
 # 🌌 Synapse
 
 ### *A Cinematic, High-Fidelity AI Exploration Universe*
-**Product of [Synaptix Technologies](https://github.com/gurnoorsingh/synapse) • Engineered by [Gurnoor Singh](https://github.com/gurnoorsingh)**
+**Product of [Synaptix Technologies](https://github.com/gurnoorsingh/synapse) • Engineered by [Gurnoor Singh](https://github.com/gurnoorsingh13)**
 
 </div>
 
