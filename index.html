@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synapse | Synaptix Technologies - Built by Gurnoor Singh</title>
+  <meta name="description" content="Synapse — An immersive learning platform by Synaptix Technologies, built by Gurnoor Singh">
+  <meta name="author" content="Gurnoor Singh">
+  <meta name="theme-color" content="#020408">
+  <meta property="og:title" content="Synapse | Synaptix Technologies - Built by Gurnoor Singh">
+  <meta property="og:description" content="An immersive, interactive learning platform under the Synaptix Technologies suite.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/quiz.css">
+  <link rel="stylesheet" href="css/labs.css">
+  <link rel="stylesheet" href="css/ethics.css">
+  <link rel="stylesheet" href="css/ml-universe.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="nebula-glow glow-blue"></div>
+<div class="nebula-glow glow-purple"></div>
+<div id="cur"></div>
+<div id="cur2"></div>
+<div class="watermark">SYNAPTIX TECHNOLOGIES · SYNAPSE</div>
+
+<div id="scroll-prog"></div>
+<canvas id="confetti-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div>
+    <div class="nav-logo">SYNAPSE</div>
+    <div class="nav-by">SYNAPTIX TECHNOLOGIES · BY GURNOOR SINGH</div>
+  </div>
+  <div class="nav-links">
+    <a class="nav-link" data-section="s1" data-action="goto" data-target="s1">WHAT IS AI</a>
+    <a class="nav-link" data-section="s2" data-action="goto" data-target="s2">AI·ML·DL</a>
+    <a class="nav-link" data-section="s3" data-action="goto" data-target="s3">TRAD VS ML</a>
+    <a class="nav-link" data-section="s4" data-action="goto" data-target="s4">LLMs</a>
+    <a class="nav-link" data-section="s5" data-action="goto" data-target="s5">LABS</a>
+    <a class="nav-link" data-section="s6" data-action="goto" data-target="s6">ETHICS</a>
+    <a class="nav-link" data-section="s7" data-action="goto" data-target="s7">ML UNIVERSE</a>
+    <a class="nav-link" data-section="s8" data-action="goto" data-target="s8">QUIZ</a>
+  </div>
+  <!-- XP HUD — integrated inline in navigation flow -->
+  <div id="xp-hud">
+    <div class="xp-left">
+      <div class="xp-label">SYNAPSE XP</div>
+      <div class="xp-val" id="xp-display">0</div>
+      <div class="xp-level" id="xp-level">LV.1 · NOVICE</div>
+    </div>
+    <div class="xp-bar-wrap">
+      <div class="xp-bar-track"><div class="xp-bar-fill" id="xp-bar"></div></div>
+      <div class="xp-bar-label" id="xp-bar-label">0 / 150 XP</div>
+    </div>
+    <div class="xp-icon">🧠</div>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-badge"><span class="hero-dot"></span>NEXT GENERATION LEARNING PLATFORM · BY GURNOOR SINGH</div>
+    <div class="hero-title">SYNAPSE</div>
+    <div class="hero-sub">The Future Is Not Coming. It Is Already Here.</div>
+    <p class="hero-desc">An immersive AI learning universe designed for the next generation of thinkers, builders, and innovators.</p>
+    
+
+
+    <div class="hero-btns">
+      <button class="btn btn-p" data-action="goto" data-target="s1">⚡ BEGIN JOURNEY</button>
+      <button class="btn btn-s" data-action="goto" data-target="s7">🌌 ML UNIVERSE</button>
+    </div>
+    <div class="hero-credit">DESIGNED &amp; BUILT BY <span>GURNOOR SINGH</span></div>
+  </div>
+  <div class="hero-scroll"><span></span><p>SCROLL</p></div>
+</section>
+
+<!-- ===== SECTION 1: WHAT IS AI ===== -->
+<section id="s1">
+  <div class="sec-wrap">
+    <div class="sec-tag">SECTION 01</div>
+    <div class="sec-title">AI Is Already <span style="color:var(--blue);text-shadow:var(--gb)">Everywhere</span></div>
+    <p class="sec-sub">Every app on your phone, every recommendation you get, every song that plays next — AI is behind it all. Tap any app to discover how.</p>
+
+    <div class="apps-grid">
+      <div class="app-card" data-action="open-popup" data-popup="youtube"><span class="app-icon">▶️</span><div class="app-name">YOUTUBE</div><div class="app-tag">Recommendation AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="netflix"><span class="app-icon">🎬</span><div class="app-name">NETFLIX</div><div class="app-tag">Prediction AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="maps"><span class="app-icon">🗺️</span><div class="app-name">GOOGLE MAPS</div><div class="app-tag">Route AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="instagram"><span class="app-icon">📸</span><div class="app-name">INSTAGRAM</div><div class="app-tag">Vision AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="alexa"><span class="app-icon">🔊</span><div class="app-name">ALEXA</div><div class="app-tag">Speech AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="faceunlock"><span class="app-icon">🔐</span><div class="app-name">FACE UNLOCK</div><div class="app-tag">Vision AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="spotify"><span class="app-icon">🎵</span><div class="app-name">SPOTIFY</div><div class="app-tag">Music AI</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="snapchat"><span class="app-icon">👻</span><div class="app-name">SNAPCHAT</div><div class="app-tag">AR Filters</div></div>
+      <div class="app-card" data-action="open-popup" data-popup="chatgpt"><span class="app-icon">🤖</span><div class="app-name">CHATGPT</div><div class="app-tag">Language AI</div></div>
+    </div>
+
+    <div class="vote-box">
+      <div class="vote-q" id="vq">Which technology does Face Unlock use on your phone?</div>
+      <div class="vote-opts" id="vo">
+        <button class="vote-btn" data-action="vote" data-correct="false">🔢 Password System</button>
+        <button class="vote-btn" data-action="vote" data-correct="true">👁️ Computer Vision AI</button>
+        <button class="vote-btn" data-action="vote" data-correct="false">📡 Bluetooth Sensor</button>
+        <button class="vote-btn" data-action="vote" data-correct="false">🔋 Fingerprint Only</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POPUP -->
+<div class="popup-bg" id="popup-bg" data-action="close-popup">
+  <div class="popup-box" data-action="stop-propagation">
+    <button class="popup-close" data-action="close-popup">✕</button>
+    <div class="popup-icon" id="pi">🤖</div>
+    <div class="popup-title" id="pt">Title</div>
+    <div class="popup-type" id="pty">AI TYPE</div>
+    <div class="popup-desc" id="pd">Description</div>
+    <div class="popup-tags" id="ptags"></div>
+  </div>
+</div>
+
+<!-- ===== SECTION 2: AI vs ML vs DL ===== -->
+<section id="s2">
+  <div class="sec-wrap">
+    <div class="sec-tag">SECTION 02</div>
+    <div class="sec-title"><span style="color:var(--blue)">AI</span> vs <span style="color:var(--purple)">ML</span> vs <span style="color:var(--magenta)">DL</span></div>
+    <p class="sec-sub">Think of it like nested universes — each one lives inside the other, each more specialized than the last.</p>
+
+    <!-- NESTED CIRCLES like reference image -->
+    <div class="venn-outer">
+      <div class="venn-ai">
+        <div class="venn-label">ARTIFICIAL INTELLIGENCE</div>
+        <div class="venn-desc">A program that can sense, reason, act, and adapt</div>
+      </div>
+      <div class="venn-ml">
+        <div class="venn-label">MACHINE LEARNING</div>
+        <div class="venn-desc">Algorithms whose performance improve as they are exposed to more data over time</div>
+      </div>
+      <div class="venn-dl">
+        <div class="venn-label">DEEP LEARNING</div>
+        <div class="venn-desc">Subset of ML using multilayered neural networks on vast data</div>
+      </div>
+    </div>
+
+    <!-- EXPLANATION CARDS -->
+    <div class="h-cards">
+      <div class="h-card h-card-ai">
+        <div class="h-num">LEVEL 1 — BROADEST</div>
+        <div class="h-title" style="color:var(--blue)">Artificial Intelligence</div>
+        <div class="h-desc">Any machine that mimics human intelligence. Includes rule-based systems, expert systems, robots, and learning systems.</div>
+        <div class="h-chips"><span class="h-chip chip-blue">Robotics</span><span class="h-chip chip-blue">Voice Assistants</span><span class="h-chip chip-blue">Chess AI</span></div>
+      </div>
+      <div class="h-card h-card-ml">
+        <div class="h-num">LEVEL 2 — INSIDE AI</div>
+        <div class="h-title" style="color:var(--purple)">Machine Learning</div>
+        <div class="h-desc">Machines learn patterns from data without explicit rules. They discover patterns automatically by looking at thousands of examples.</div>
+        <div class="h-chips"><span class="h-chip chip-purple">Spam Filter</span><span class="h-chip chip-purple">Recommendations</span><span class="h-chip chip-purple">Predictions</span></div>
+      </div>
+      <div class="h-card h-card-dl">
+        <div class="h-num">LEVEL 3 — INSIDE ML</div>
+        <div class="h-title" style="color:var(--magenta)">Deep Learning</div>
+        <div class="h-desc">Uses neural networks with many layers (like a brain!) to learn complex patterns from huge amounts of data automatically.</div>
+        <div class="h-chips"><span class="h-chip chip-magenta">ChatGPT</span><span class="h-chip chip-magenta">Image Generation</span><span class="h-chip chip-magenta">Self-Driving Cars</span></div>
+      </div>
+    </div>
+
+    <!-- DRAG AND DROP GAME -->
+    <div style="margin-bottom:60px">
+      <div class="drag-game-title">🎮 DRAG &amp; DROP CHALLENGE — Place each example in the right category!</div>
+      <div class="drag-cards-row" id="drag-cards">
+        <div class="drag-card" draggable="true" data-ans="AI" id="dc1">♟️ Chess AI (Rule-Based)</div>
+        <div class="drag-card" draggable="true" data-ans="ML" id="dc2">📧 Spam Detector</div>
+        <div class="drag-card" draggable="true" data-ans="DL" id="dc3">💬 ChatGPT</div>
+        <div class="drag-card" draggable="true" data-ans="AI" id="dc4">🤖 Siri Assistant</div>
+        <div class="drag-card" draggable="true" data-ans="DL" id="dc5">🚗 Self-Driving Car</div>
+        <div class="drag-card" draggable="true" data-ans="ML" id="dc6">🎬 Netflix Recs</div>
+        <div class="drag-card" draggable="true" data-ans="ML" id="dc7">🔍 Face Recognition</div>
+      </div>
+      <div class="drop-zones">
+        <div class="drop-zone" id="dz-AI" ondragover="dzOver(event)" ondragleave="dzLeave(event)" ondrop="dzDrop(event,'AI')">
+          <div class="drop-zone-title" style="color:var(--blue)">🤖 ARTIFICIAL INTELLIGENCE</div>
+          <div class="dropped-items" id="dz-AI-items"></div>
+        </div>
+        <div class="drop-zone" id="dz-ML" ondragover="dzOver(event)" ondragleave="dzLeave(event)" ondrop="dzDrop(event,'ML')">
+          <div class="drop-zone-title" style="color:var(--purple)">🧠 MACHINE LEARNING</div>
+          <div class="dropped-items" id="dz-ML-items"></div>
+        </div>
+        <div class="drop-zone" id="dz-DL" ondragover="dzOver(event)" ondragleave="dzLeave(event)" ondrop="dzDrop(event,'DL')">
+          <div class="drop-zone-title" style="color:var(--magenta)">⚡ DEEP LEARNING</div>
+          <div class="dropped-items" id="dz-DL-items"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- INLINE CLASSIFICATION & REGRESSION -->
+    <div class="sec-tag" style="margin-bottom:16px">HANDS-ON: CLASSIFICATION &amp; PREDICTION</div>
+    <p style="color:var(--dim);font-size:14px;margin-bottom:28px">These are the two most common types of Machine Learning tasks. Try them right here:</p>
+    <div class="sim-grid">
+      <!-- CLASSIFICATION -->
+      <div class="sim-box">
+        <div class="sim-title">📂 CLASSIFICATION</div>
+        <div class="sim-sub">AI sorts data into categories. Drag the emojis into the correct group!</div>
+        <div class="classify-imgs" id="clf-imgs">
+          <div class="c-img" draggable="true" data-cat="fruit" id="ci-1">🍎</div>
+          <div class="c-img" draggable="true" data-cat="animal" id="ci-2">🐱</div>
+          <div class="c-img" draggable="true" data-cat="fruit" id="ci-3">🍌</div>
+          <div class="c-img" draggable="true" data-cat="animal" id="ci-4">🐶</div>
+          <div class="c-img" draggable="true" data-cat="fruit" id="ci-5">🍇</div>
+          <div class="c-img" draggable="true" data-cat="animal" id="ci-6">🐦</div>
+        </div>
+        <div class="c-zones">
+          <div class="c-zone" id="cz-animal" ondragover="czOver(event)" ondragleave="czLeave(event)" ondrop="czDrop(event,'animal')">
+            <div class="c-zone-label">🐾 ANIMALS</div>
+            <div class="c-zone-items" id="cz-animal-items"></div>
+          </div>
+          <div class="c-zone" id="cz-fruit" ondragover="czOver(event)" ondragleave="czLeave(event)" ondrop="czDrop(event,'fruit')">
+            <div class="c-zone-label">🍓 FRUITS</div>
+            <div class="c-zone-items" id="cz-fruit-items"></div>
+          </div>
+        </div>
+        <div id="clf-feedback" style="margin-top:12px;font-family:var(--fd);font-size:10px;letter-spacing:1px;color:var(--dim);text-align:center"></div>
+      </div>
+      <!-- REGRESSION -->
+      <div class="sim-box">
+        <div class="sim-title">📈 REGRESSION (PREDICTION)</div>
+        <div class="sim-sub">AI predicts a number. Move the sliders and watch the AI predict the house price!</div>
+        <div style="margin-top:8px">
+          <div class="reg-slider-row">
+            <div class="reg-slider-label">SIZE (sqft)</div>
+            <input type="range" min="500" max="5000" value="2000" oninput="updateReg()" id="reg1">
+            <div class="reg-val" id="rv1">2000</div>
+          </div>
+          <div class="reg-slider-row">
+            <div class="reg-slider-label">BEDROOMS</div>
+            <input type="range" min="1" max="8" value="3" oninput="updateReg()" id="reg2">
+            <div class="reg-val" id="rv2">3</div>
+          </div>
+          <div class="reg-slider-row">
+            <div class="reg-slider-label">LOCATION</div>
+            <input type="range" min="1" max="10" value="5" oninput="updateReg()" id="reg3">
+            <div class="reg-val" id="rv3">5/10</div>
+          </div>
+        </div>
+        <div class="reg-result">
+          <div class="reg-result-label">🤖 AI PREDICTED PRICE</div>
+          <div class="reg-result-val" id="reg-price">₹45,00,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: TRADITIONAL vs ML ===== -->
+<section id="s3">
+  <div class="sec-wrap">
+    <div class="sec-tag">SECTION 03</div>
+    <div class="sec-title">Traditional Programming <span style="color:var(--purple)">vs</span> Machine Learning</div>
+    <p class="sec-sub">This is the single most important concept shift in all of computer science. Everything changed when we flipped the model.</p>
+
+    <div class="split">
+      <div class="split-panel split-trad">
+        <div class="split-head">📏 TRADITIONAL PROGRAMMING</div>
+        <p style="color:var(--dim);font-size:13px;margin-bottom:18px;line-height:1.7">A human writes all the rules. The computer follows them exactly. You must think of every case in advance.</p>
+        <div class="flow-row">
+          <div class="flow-box fb-orange">Rules</div><div class="flow-arrow">+</div>
+          <div class="flow-box fb-orange">Data</div><div class="flow-arrow">→</div>
+          <div class="flow-box fb-blue">Output</div>
+        </div>
+        <div class="code-block">
+if marks &gt;= 90:<br>
+&nbsp;&nbsp;grade = "A"<br>
+elif marks &gt;= 75:<br>
+&nbsp;&nbsp;grade = "B"<br>
+elif marks &gt;= 60:<br>
+&nbsp;&nbsp;grade = "C"<br>
+else:<br>
+&nbsp;&nbsp;grade = "F"
+        </div>
+        <p style="color:var(--dim);font-size:12px;line-height:1.7">✅ Great for clear rules<br>❌ Fails when rules are complex or unknown</p>
+      </div>
+      <div class="split-panel split-ml">
+        <div class="split-head">🧠 MACHINE LEARNING</div>
+        <p style="color:var(--dim);font-size:13px;margin-bottom:18px;line-height:1.7">You give the machine DATA and the correct ANSWERS. It figures out the rules itself — even rules too complex for humans to write!</p>
+        <div class="flow-row">
+          <div class="flow-box fb-purple">Data</div><div class="flow-arrow">+</div>
+          <div class="flow-box fb-purple">Answers</div><div class="flow-arrow">→</div>
+          <div class="flow-box fb-blue">Rules (Model)</div>
+        </div>
+        <div style="background:#0a0f1a;border-radius:12px;padding:18px;margin-bottom:16px;border:1px solid rgba(139,92,246,.2)">
+          <div style="font-family:var(--fm);font-size:12px;color:var(--purple);line-height:1.9">
+            📸 1000s of cat photos → "This is a cat"<br>
+            📸 1000s of dog photos → "This is a dog"<br>
+            <span style="color:var(--green)">→ AI learns the difference itself!</span>
+          </div>
+        </div>
+        <p style="color:var(--dim);font-size:12px;line-height:1.7">✅ Learns patterns humans can't code<br>✅ Improves with more data</p>
+      </div>
+    </div>
+    <div class="paradigm-wrap">
+      <div class="paradigm-label">DRAG TO EXPLORE THE SPECTRUM</div>
+      <input type="range" id="paradigm-slider" min="0" max="100" value="50" oninput="updateParadigm(this.value)">
+      <div class="paradigm-ends"><span>MORE HUMAN RULES</span><span>MORE MACHINE LEARNING</span></div>
+      <div id="paradigm-output" style="margin-top:14px;text-align:center;font-family:var(--fd);font-size:12px;color:var(--purple);min-height:24px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: LLMs ===== -->
+<section id="s4">
+  <div class="sec-wrap">
+    <div class="sec-tag">SECTION 04</div>
+    <div class="sec-title">Large Language <span style="color:var(--purple)">Models</span></div>
+    <p class="sec-sub">Machines that learned human language by reading trillions of words. They predict what comes next, incredibly well.</p>
+
+    <div class="llm-stats">
+      <div class="llm-stat"><span class="llm-stat-num" data-count="1000000000000">0</span><div class="llm-stat-label">TRAINING TOKENS</div></div>
+      <div class="llm-stat"><span class="llm-stat-num" data-count="175000000000">0</span><div class="llm-stat-label">GPT-3 PARAMETERS</div></div>
+      <div class="llm-stat"><span class="llm-stat-num" data-count="96">0</span><div class="llm-stat-label">TRANSFORMER LAYERS</div></div>
+    </div>
+
+    <div class="token-game">
+      <div class="token-game-title">🔮 TOKEN PREDICTION GAME — Click a prompt and watch AI complete it token by token</div>
+      <div class="token-chips">
+        <div class="t-chip" data-action="run-tokens" data-prompt="The capital of India is">The capital of India is...</div>
+        <div class="t-chip" data-action="run-tokens" data-prompt="Artificial Intelligence is">AI is...</div>
+        <div class="t-chip" data-action="run-tokens" data-prompt="The fastest animal on Earth is">Fastest animal...</div>
+        <div class="t-chip" data-action="run-tokens" data-prompt="Water is made of">Water is made of...</div>
+      </div>
+      <div class="token-stream" id="token-stream"><span style="color:var(--dim);font-family:var(--fd);font-size:11px;letter-spacing:2px">← Click a prompt above</span></div>
+    </div>
+
+    <div class="playground">
+      <div class="playground-title">✨ PROMPT PLAYGROUND — Better prompts = Better outputs</div>
+      <div class="pg-chips">
+        <div class="pg-chip" data-action="run-prompt" data-prompt="Explain black holes to a 5 year old in 3 sentences">🌌 Black holes for kids</div>
+        <div class="pg-chip" data-action="run-prompt" data-prompt="Write a 4-line rap song about artificial intelligence">🎤 AI rap song</div>
+        <div class="pg-chip" data-action="run-prompt" data-prompt="Explain cricket rules like an excited anime narrator">⚡ Cricket × Anime</div>
+        <div class="pg-chip" data-action="run-prompt" data-prompt="What would a robot eat for breakfast? Be creative!">🤖 Robot breakfast</div>
+      </div>
+      <div class="pg-input-wrap">
+        <input class="pg-input" id="pg-input" placeholder="Type your own prompt and press Enter...">
+        <button class="btn btn-p btn-sm" data-action="run-prompt-input">RUN →</button>
+      </div>
+      <div class="pg-output" id="pg-output"><span style="color:var(--dim);font-family:var(--fd);font-size:11px;letter-spacing:2px">AWAITING PROMPT...</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 5: AI LABS ===== -->
+<section id="s5">
+  <div class="sec-wrap">
+    <div class="sec-tag">SECTION 05</div>
+    <div class="sec-title">Real World <span style="color:var(--purple)">AI Labs</span></div>
+    <p class="sec-sub">Enter six interactive AI laboratories. This is where learning becomes doing.</p>
+
+    <div class="labs-grid">
+      <div class="lab-card" data-action="open-lab" data-lab="drawing">
+        <div class="lab-icon">✏️</div>
+        <div class="lab-title">Quick Draw AI</div>
+        <div class="lab-desc">Draw anything on the canvas. Watch AI guess what you drew using pattern recognition in real-time.</div>
+        <div class="lab-footer"><span class="lab-tag">PATTERN RECOGNITION</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+      <div class="lab-card" data-action="open-lab" data-lab="voice">
+        <div class="lab-icon">🎙️</div>
+        <div class="lab-title">Voice AI Studio</div>
+        <div class="lab-desc">Type any text and watch it transform into speech. See the AI voice waveform animate in real-time.</div>
+        <div class="lab-footer"><span class="lab-tag">SPEECH SYNTHESIS</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+      <div class="lab-card" data-action="open-lab" data-lab="sentiment">
+        <div class="lab-icon">💬</div>
+        <div class="lab-title">Sentiment Analyzer</div>
+        <div class="lab-desc">Type a sentence. AI analyzes the emotion and mood — positive, negative, or neutral — with confidence scores.</div>
+        <div class="lab-footer"><span class="lab-tag">NLP</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+      <div class="lab-card" data-action="open-lab" data-lab="image">
+        <div class="lab-icon">🎨</div>
+        <div class="lab-title">Image Generation</div>
+        <div class="lab-desc">Type a prompt and watch AI build an image from pixels. See how diffusion models create art from text.</div>
+        <div class="lab-footer"><span class="lab-tag">DIFFUSION MODEL</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+      <div class="lab-card" data-action="open-lab" data-lab="numbers">
+        <div class="lab-icon">🔢</div>
+        <div class="lab-title">Number Classifier</div>
+        <div class="lab-desc">Draw a handwritten digit (0-9). The neural network identifies which number it is with confidence scores.</div>
+        <div class="lab-footer"><span class="lab-tag">NEURAL NETWORK</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+      <div class="lab-card" data-action="open-lab" data-lab="bias">
+        <div class="lab-icon">⚖️</div>
+        <div class="lab-title">AI Bias Lab</div>
+        <div class="lab-desc">Explore how biased training data creates biased AI. Interactive scenarios showing why fairness in AI matters.</div>
+        <div class="lab-footer"><span class="lab-tag">AI ETHICS</span><span class="lab-enter">ENTER LAB →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAB MODAL -->
+<div class="lab-modal" id="lab-modal">
+  <div class="lab-inner">
+    <div class="lab-header">
+      <div class="lab-header-title" id="lab-title">Lab</div>
+      <button class="popup-close" data-action="close-lab">✕</button>
+    </div>
+    <div class="lab-body" id="lab-body"></div>
+  </div>
+</div>
+
+<!-- ===== SECTION 6: ETHICS ===== -->
+<section id="s6">
+  <div class="sec-wrap">
+    <div class="ethics-header">
+      <div class="sec-tag" style="justify-content:center">SECTION 06 — AI ETHICS &amp; SAFETY</div>
+      <div class="glitch">Can You Trust What You See?</div>
+      <p style="color:var(--dim);max-width:600px;margin:18px auto 0;font-size:15px;line-height:1.8">AI can create fake voices, fake faces, fake videos. Understanding this is one of the most important skills of your generation.</p>
+    </div>
+
+    <div class="df-game">
+      <div class="sec-tag" style="justify-content:center;margin-bottom:20px">REAL OR FAKE? — DEEPFAKE DETECTOR</div>
+      <div class="df-item" id="df-item">
+        <div class="df-item-text" id="df-text">Loading challenge...</div>
+      </div>
+      <div class="df-btns">
+        <button class="df-real" data-action="df-vote" data-guess="real">✅ REAL</button>
+        <button class="df-fake" data-action="df-vote" data-guess="fake">❌ FAKE</button>
+      </div>
+      <div class="df-result" id="df-result"></div>
+      <div class="df-score">SCORE: <span id="df-score" style="color:var(--gold)">0</span> / <span id="df-total">0</span></div>
+    </div>
+
+    <div style="max-width:900px;margin:0 auto">
+      <div class="sec-tag" style="justify-content:center;margin-bottom:24px">ETHICS SCENARIOS — WHAT WOULD YOU DO?</div>
+      <div class="scenario-card">
+        <div class="scenario-q">🎙️ You receive a voice message from your school principal saying classes are cancelled tomorrow. But something sounds slightly off. What do you do?</div>
+        <div class="scenario-opts">
+          <button class="sc-opt" data-action="pick-scenario" data-choice="bad">A. Believe it and tell all your friends, skip school</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="good">B. Verify by calling the school directly or checking official channels</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="bad">C. Share it on WhatsApp groups immediately</button>
+        </div>
+      </div>
+      <div class="scenario-card">
+        <div class="scenario-q">🤖 You find an AI tool that can write your entire homework essay perfectly. The teacher can't detect it. What do you do?</div>
+        <div class="scenario-opts">
+          <button class="sc-opt" data-action="pick-scenario" data-choice="bad">A. Use it fully — save time, get marks</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="good">B. Use it to understand the topic, then write yourself</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="good">C. Don't use it — your own learning matters more</button>
+        </div>
+      </div>
+      <div class="scenario-card">
+        <div class="scenario-q">📸 A classmate's face was put into a fake embarrassing video by AI and someone shared it in your class group. What's the right action?</div>
+        <div class="scenario-opts">
+          <button class="sc-opt" data-action="pick-scenario" data-choice="bad">A. Share it — it's just a joke</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="good">B. Report it to a trusted teacher or parent immediately</button>
+          <button class="sc-opt" data-action="pick-scenario" data-choice="bad">C. Ignore it — not your problem</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 7: ML UNIVERSE ===== -->
+<section id="s7" style="background:#020408">
+  <canvas id="ml-bg-canvas" class="bg-canvas"></canvas>
+  <div class="sec-wrap">
+    <div class="ml-universe-header">
+      <div class="sec-tag" style="justify-content:center">SECTION 07</div>
+      <div class="sec-title text-center" style="text-align:center">Machine Learning <span style="color:var(--purple)">Universe</span></div>
+      <p style="color:var(--dim);max-width:650px;margin:0 auto;font-size:15px;line-height:1.8">Three great families of learning. Each one a different way machines discover patterns from the world.</p>
+    </div>
+    <div class="ml-branches">
+
+      <!-- SUPERVISED -->
+      <div class="ml-branch ml-supervised">
+        <div class="ml-branch-head">
+          <div class="ml-branch-dot">🏷️</div>
+          <div class="ml-branch-title">Supervised Learning</div>
+          <div class="ml-branch-desc">Learn from labeled examples — like a teacher marking your answers right or wrong. Give AI the answers; it learns the rules.</div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap">
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.3);color:var(--orange);font-family:var(--fd);letter-spacing:1px">Classification</span>
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(251,146,60,.1);border:1px solid rgba(251,146,60,.3);color:var(--orange);font-family:var(--fd);letter-spacing:1px">Regression</span>
+          </div>
+        </div>
+        <div class="ml-branch-body">
+          <div class="ml-label">DRAG EMOJIS TO CLASSIFY</div>
+          <div class="ml-classify-imgs" id="mlclf-imgs">
+            <div class="ml-c-img" draggable="true" data-cat="fruit" id="mci-1">🍊</div>
+            <div class="ml-c-img" draggable="true" data-cat="animal" id="mci-2">🐘</div>
+            <div class="ml-c-img" draggable="true" data-cat="fruit" id="mci-3">🍓</div>
+            <div class="ml-c-img" draggable="true" data-cat="animal" id="mci-4">🦁</div>
+          </div>
+          <div class="ml-c-zones">
+            <div class="ml-c-zone" id="mlcz-animal" ondragover="mlczOver(event)" ondragleave="mlczLeave(event)" ondrop="mlczDrop(event,'animal')">
+              <div class="ml-c-zone-label">🐾 ANIMALS</div>
+              <div class="ml-c-zone-items" id="mlcz-animal-items"></div>
+            </div>
+            <div class="ml-c-zone" id="mlcz-fruit" ondragover="mlczOver(event)" ondragleave="mlczLeave(event)" ondrop="mlczDrop(event,'fruit')">
+              <div class="ml-c-zone-label">🍓 FRUITS</div>
+              <div class="ml-c-zone-items" id="mlcz-fruit-items"></div>
+            </div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="ml-label">HOUSE PRICE REGRESSION</div>
+            <div class="ml-reg-sliders">
+              <div class="ml-reg-row"><span class="ml-reg-label">SIZE (sqft)</span><input type="range" min="500" max="5000" value="2000" oninput="updateMLReg()" id="mlreg1"><span class="ml-reg-val" id="mlrv1">2000</span></div>
+              <div class="ml-reg-row"><span class="ml-reg-label">ROOMS</span><input type="range" min="1" max="10" value="3" oninput="updateMLReg()" id="mlreg2"><span class="ml-reg-val" id="mlrv2">3</span></div>
+              <div class="ml-reg-row"><span class="ml-reg-label">LOCATION</span><input type="range" min="1" max="10" value="5" oninput="updateMLReg()" id="mlreg3"><span class="ml-reg-val" id="mlrv3">5/10</span></div>
+            </div>
+            <div class="ml-reg-result"><div class="ml-reg-result-label">🤖 PREDICTED PRICE</div><div class="ml-reg-result-val" id="mlreg-price">₹45,00,000</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNSUPERVISED -->
+      <div class="ml-branch ml-unsupervised">
+        <div class="ml-branch-head">
+          <div class="ml-branch-dot">🔮</div>
+          <div class="ml-branch-title">Unsupervised Learning</div>
+          <div class="ml-branch-desc">No labels. No teacher. AI finds hidden patterns in raw data on its own — discovering structure nobody told it about.</div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap">
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(232,121,249,.1);border:1px solid rgba(232,121,249,.3);color:var(--magenta);font-family:var(--fd);letter-spacing:1px">Clustering</span>
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(232,121,249,.1);border:1px solid rgba(232,121,249,.3);color:var(--magenta);font-family:var(--fd);letter-spacing:1px">Patterns</span>
+          </div>
+        </div>
+        <div class="ml-branch-body">
+          <div class="ml-label">K-MEANS CLUSTERING SIMULATION</div>
+          <canvas id="cluster-canvas" height="180"></canvas>
+          <button class="btn btn-sm" style="width:100%;margin-top:10px;background:rgba(232,121,249,.12);border:1px solid rgba(232,121,249,.35);color:var(--magenta)" data-action="run-clustering">🔮 GROUP SIMILAR DATA</button>
+          <p style="color:var(--dim);font-size:11px;margin-top:8px;line-height:1.6">AI groups data points into clusters without any labels — just by finding which points are similar to each other.</p>
+        </div>
+      </div>
+
+      <!-- REINFORCEMENT -->
+      <div class="ml-branch ml-reinforcement">
+        <div class="ml-branch-head">
+          <div class="ml-branch-dot">🎮</div>
+          <div class="ml-branch-title">Reinforcement Learning</div>
+          <div class="ml-branch-desc">Learning through trial and error with rewards and punishments — like training a dog. Used in games, robots, self-driving cars.</div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap">
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(0,200,255,.1);border:1px solid rgba(0,200,255,.3);color:var(--blue);font-family:var(--fd);letter-spacing:1px">Game AI</span>
+            <span style="padding:3px 10px;border-radius:100px;font-size:10px;background:rgba(0,200,255,.1);border:1px solid rgba(0,200,255,.3);color:var(--blue);font-family:var(--fd);letter-spacing:1px">Navigation</span>
+          </div>
+        </div>
+        <div class="ml-branch-body">
+          <div class="ml-label">MAZE NAVIGATION — AI LEARNS OVER TIME</div>
+          <canvas id="maze-canvas" height="180"></canvas>
+          <div class="maze-controls">
+            <button class="maze-btn mb-start" data-action="start-maze">▶ START LEARNING</button>
+            <button class="maze-btn mb-reset" data-action="reset-maze">↺ RESET</button>
+          </div>
+          <div class="maze-info">Episode: <span id="maze-ep">0</span> | Steps: <span id="maze-steps">0</span> | Best: <span id="maze-best">—</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 8: QUIZ ===== -->
+<section id="s8">
+  <div class="sec-wrap">
+    <div class="sec-tag" style="justify-content:center">FINAL CHALLENGE</div>
+    <div class="sec-title" style="text-align:center">Test Your <span style="color:var(--gold);text-shadow:0 0 20px rgba(251,191,36,.5)">AI Knowledge</span></div>
+    <p style="color:var(--dim);text-align:center;max-width:500px;margin:0 auto 48px;line-height:1.8">10 questions. Each correct answer earns XP. Are you ready?</p>
+
+    <div class="quiz-wrap">
+      <div class="quiz-prog-row">
+        <div class="quiz-num" id="q-counter">Question 1 of 10</div>
+        <div class="quiz-prog-bar"><div class="quiz-prog-fill" id="q-prog" style="width:10%"></div></div>
+        <div class="quiz-num" id="q-score">Score: 0</div>
+      </div>
+      <div class="quiz-card" id="quiz-card">
+        <div class="quiz-q" id="q-text">Loading...</div>
+        <div class="quiz-opts" id="q-opts"></div>
+        <div class="quiz-feedback" id="q-feedback"></div>
+        <button class="btn btn-p quiz-next" id="q-next" style="display:none" data-action="next-question">NEXT QUESTION →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GRAND ENDING ===== -->
+<section id="s9">
+  <canvas id="ending-canvas"></canvas>
+  <div class="ending-wrap">
+    <div class="sec-tag" style="justify-content:center;margin-bottom:28px">🎉 JOURNEY COMPLETE</div>
+    <div class="ending-title">
+      <span class="et1">"You are not too early for AI.</span>
+      <span class="et2">You are the first generation growing with it."</span>
+    </div>
+    <p style="color:var(--dim);max-width:480px;margin:0 auto 20px;font-size:15px;line-height:1.8">The future of AI is being written right now — and you are its authors.</p>
+
+    <div class="ending-bottom">
+      <div class="cert">
+        <div class="cert-label">CERTIFICATE OF COMPLETION</div>
+        <div class="cert-title">SYNAPSE</div>
+        <div class="cert-name">FUTURE SYNAPSE PIONEER</div>
+        <div class="cert-desc">Has completed the Synapse immersive learning experience by Synaptix Technologies, demonstrating knowledge of AI, ML, Deep Learning, LLMs, and AI Ethics.</div>
+        <div class="cert-badges">
+          <div class="cert-badge" title="AI Basics">🤖</div>
+          <div class="cert-badge" title="ML Master">🧠</div>
+          <div class="cert-badge" title="Ethics Guardian">⚖️</div>
+          <div class="cert-badge" title="Lab Pioneer">🔬</div>
+          <div class="cert-badge" title="Quiz Champion">🏆</div>
+        </div>
+        <div class="cert-xp">TOTAL XP EARNED: <span id="cert-xp" style="color:var(--gold)">0</span></div>
+        <div class="cert-sig">
+          <div style="font-size:22px">⚡</div>
+          <div>
+            <div class="cert-sig-name">GURNOOR SINGH</div>
+            <div class="cert-sig-role">SYNAPTIX TECHNOLOGIES · CREATOR</div>
+          </div>
+          <div style="font-family:var(--fd);font-size:8px;letter-spacing:1px;color:rgba(255,255,255,.55);margin-left:auto">© 2026 SYNAPTIX TECHNOLOGIES</div>
+        </div>
+      </div>
+      <div class="leaderboard">
+        <div class="lb-head">🏆 CLASS LEADERBOARD</div>
+        <div class="lb-row"><div class="lb-rank gold">01</div><div class="lb-avatar">🦁</div><div class="lb-name">Arjun S.</div><div class="lb-xp">850 XP</div></div>
+        <div class="lb-row"><div class="lb-rank silver">02</div><div class="lb-avatar">🦊</div><div class="lb-name">Priya K.</div><div class="lb-xp">790 XP</div></div>
+        <div class="lb-row"><div class="lb-rank bronze">03</div><div class="lb-avatar">🐉</div><div class="lb-name">Dev M.</div><div class="lb-xp">720 XP</div></div>
+        <div class="lb-row lb-you">
+          <div class="lb-rank" style="color:var(--purple)">04</div>
+          <div class="lb-avatar">⭐</div>
+          <div class="lb-name">You</div>
+          <div class="lb-xp" id="your-xp">0 XP</div>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-p" style="margin-top:40px" data-action="goto" data-target="hero">🚀 EXPLORE AGAIN</button>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">SYNAPSE</div>
+      <div class="footer-creator">✦ BY GURNOOR SINGH · PRODUCT OF SYNAPTIX TECHNOLOGIES ✦</div>
+      <p class="footer-desc">A cinematic, immersive learning platform crafted by Synaptix Technologies. Every interaction, every simulation, every moment of wonder — built with love for curious minds.</p>
+      <div class="footer-sig">
+        <div style="font-size:22px">⚡</div>
+        <div>
+          <div class="footer-sig-name">GURNOOR SINGH</div>
+          <div class="footer-sig-role">SYNAPTIX TECHNOLOGIES · CREATOR</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">EXPLORE</div>
+      <a class="footer-link" data-action="goto" data-target="s1">What Is AI</a>
+      <a class="footer-link" data-action="goto" data-target="s2">AI vs ML vs DL</a>
+      <a class="footer-link" data-action="goto" data-target="s3">Traditional vs ML</a>
+      <a class="footer-link" data-action="goto" data-target="s4">Large Language Models</a>
+      <a class="footer-link" data-action="goto" data-target="s5">Real World AI Labs</a>
+      <a class="footer-link" data-action="goto" data-target="s6">Ethics &amp; Deepfakes</a>
+    </div>
+    <div>
+      <div class="footer-col-title">LEARN</div>
+      <a class="footer-link" data-action="goto" data-target="s7">ML Universe</a>
+      <a class="footer-link" data-action="goto" data-target="s8">Knowledge Quiz</a>
+      <a class="footer-link" data-action="goto" data-target="s9">Certificate</a>
+      <div class="footer-col-title" style="margin-top:24px">BUILT WITH</div>
+      <div style="display:flex;gap:7px;flex-wrap:wrap">
+        <span style="font-family:var(--fd);font-size:8px;color:rgba(139,92,246,.5);padding:3px 9px;border:1px solid rgba(139,92,246,.15);border-radius:100px">HTML5</span>
+        <span style="font-family:var(--fd);font-size:8px;color:rgba(139,92,246,.5);padding:3px 9px;border:1px solid rgba(139,92,246,.15);border-radius:100px">CSS3</span>
+        <span style="font-family:var(--fd);font-size:8px;color:rgba(139,92,246,.5);padding:3px 9px;border:1px solid rgba(139,92,246,.15);border-radius:100px">Canvas API</span>
+        <span style="font-family:var(--fd);font-size:8px;color:rgba(139,92,246,.5);padding:3px 9px;border:1px solid rgba(139,92,246,.15);border-radius:100px">Web Speech</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 <strong>Synaptix Technologies</strong> · Developed by <strong>Gurnoor Singh</strong> · ALL RIGHTS RESERVED</div>
+    <div style="font-family:var(--fd);font-size:9px;letter-spacing:2px;color:rgba(139,92,246,.4)">BUILT FOR MIND WITH PASSION</div>
+    <div class="footer-rights">UNAUTHORIZED REPRODUCTION PROHIBITED</div>
+  </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "synapse",
+  "version": "1.0.0",
+  "description": "An immersive, cinematic learning universe mapping the frontiers of Artificial Intelligence — Product of Synaptix Technologies, built by Gurnoor Singh",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "test": "node test-interactive.js"
+  },
+  "keywords": [
+    "ai",
+    "machine-learning",
+    "deep-learning",
+    "education",
+    "gamification",
+    "es-modules",
+    "canvas",
+    "interactive"
+  ],
+  "author": "Gurnoor Singh",
+  "license": "MIT",
+  "devDependencies": {
+    "puppeteer": "^24.43.1"
+  }
+}
