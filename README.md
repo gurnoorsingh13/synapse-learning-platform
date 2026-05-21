@@ -5,9 +5,6 @@
   ================================================================
 -->
 
-<p align="center">
-  <img src="docs/images/banner.png" alt="Synapse Banner" width="100%" style="border-radius: 16px; border: 1px solid rgba(139, 92, 246, 0.45); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(139, 92, 246, 0.25);">
-</p>
 
 ```
    =====================================================================
