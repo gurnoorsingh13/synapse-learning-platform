@@ -5,19 +5,14 @@
   ================================================================
 -->
 
+<div align="center">
 
-```
-   =====================================================================
-     ______  __  __ _   __ ___    ____   _____ ______
-    / ___/ \/ / / // | / //   |  / __ \ / ___// ____/
-    \__ \ \  / / //  |/ // /| | / /_/ / \__ \/ __/   
-   ___/ / / / / // /|  // ___ |/ ____/ ___/ / /___   
-  /____/ /_/ /_//_/ |_//_/  |_/_/     /____/_____/   
-                                                     
-   =====================================================================
-            A CINEMATIC, HIGH-FIDELITY AI EXPLORATION UNIVERSE
-       Product of Synaptix Technologies • Engineered by Gurnoor Singh
-```
+# 🌌 Synapse
+
+### *A Cinematic, High-Fidelity AI Exploration Universe*
+**Product of [Synaptix Technologies](https://github.com/gurnoorsingh/synapse) • Engineered by [Gurnoor Singh](https://github.com/gurnoorsingh)**
+
+</div>
 
 <p align="center">
   <a href="https://github.com/gurnoorsingh/synapse"><img src="https://img.shields.io/badge/Release-v2.1.0--Alpha-00c8ff?style=for-the-badge&logo=codeforces&logoColor=00c8ff" alt="Release"></a>
